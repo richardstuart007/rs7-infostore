@@ -83,7 +83,7 @@ rs7 setup — move the infostore copy onto its own git repo, database and rs7-sh
     git status --short
   - [x] Confirm any manual SQL from earlier steps has been run. (Only SQL was step 4's CREATE DATABASE — confirmed run.)
   - [x] #commit: type-check and build, patch version bump, first commit (everything, git add -A), push to GitHub (push.autoSetupRemote sets the upstream), then this plan moved to docs/archive and that move committed and pushed too.
-  - [ ] Check the commit is on GitHub:
+  - [x] Check the commit is on GitHub: ba55a09 pushed, main tracking origin/main.
     git log --oneline -3
     git status -sb
 
